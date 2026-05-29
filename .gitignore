@@ -1,0 +1,6 @@
+.elf
+.hex
+build
+compile_commands.json
+.cache
+
